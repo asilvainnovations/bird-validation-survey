@@ -182,6 +182,12 @@ function buildNotification(subject: string, message: string): { subject: string;
 const ALLOWED_ORIGINS = [
   "http://localhost:5173", "http://localhost:8080",
   "https://bird-validation-survey.bolt.host", "https://asilvainnovations.com",
+  // Deployment-specific origins (e.g. the Vercel production domain), comma-separated,
+  // set as a Supabase Edge Function secret: EXTRA_ALLOWED_ORIGINS=https://a.example,https://b.example
+  ...(Deno.env.get("EXTRA_ALLOWED_ORIGINS") ?? "")
+    .split(",")
+    .map((o) => o.trim().replace(/\/$/, ""))
+    .filter(Boolean),
 ];
 function isAllowedOrigin(origin: string | null): boolean {
   if (!origin) return false;
