@@ -6,6 +6,12 @@ const ALLOWED_ORIGINS = [
   "http://localhost:8080",
   "https://bird-validation-survey.bolt.host",
   "https://asilvainnovations.com",
+  // Deployment-specific origins (e.g. the Vercel production domain), comma-separated,
+  // set as a Supabase Edge Function secret: EXTRA_ALLOWED_ORIGINS=https://a.example,https://b.example
+  ...(Deno.env.get("EXTRA_ALLOWED_ORIGINS") ?? "")
+    .split(",")
+    .map((o) => o.trim().replace(/\/$/, ""))
+    .filter(Boolean),
 ];
 
 // SECURITY FIX (2026-07-30 audit): previously fell back to ALLOWED_ORIGINS[0]
