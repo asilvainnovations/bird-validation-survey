@@ -572,7 +572,7 @@ export const BIRD_IMAGES = {
     category: "framework",
     section: "section12",
     alt: "Balanced Scorecard",
-    description: "Four-perspective pyramid: Learning & Growth → Internal Processes → Customer/Stakeholder → Financial Impact (550B GRDP, 20,000+ jobs, <20% poverty).",
+    description: "Four-perspective pyramid: Learning & Growth → Internal Processes → Customer/Stakeholder → Financial Impact (₱550B GRDP, 20,000+ jobs, poverty below 8% of families).",
   },
   economicOutcomesBSC: {
     title: "Economic Outcomes in Balanced Scorecard View",
@@ -661,7 +661,7 @@ export const BIRD_SITES = {
   contact: {
     title: "Contact",
     url: "https://bird-contact.asilvainnovations.com",
-    description: "Contact page for the Bangsamoro Board of Investments - Ministry of Trade, Investment and Tourism.",
+    description: "Contact page for the Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT).",
   },
   actorsValueMap: {
     title: "Actors and Value Map",
