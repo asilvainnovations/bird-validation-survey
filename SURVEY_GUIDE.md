@@ -20,7 +20,7 @@
 ## 1. Introduction
 
 ### What is BIRD 2026-2035?
-The **Bangsamoro Investment Roadmap (BIRD) 2026-2035** is the comprehensive, evidence-based strategic plan designed to transform the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) into a competitive, inclusive, and sustainable investment destination. Developed by the Board of Investments - Ministry of Trade, Investments and Tourism (BOI-MTIT BARMM), BIRD serves as the region's 10-year master plan.
+The **Bangsamoro Investment Roadmap (BIRD) 2026-2035** is the comprehensive, evidence-based strategic plan designed to transform the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) into a competitive, inclusive, and sustainable investment destination. Developed by the Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT BARMM), BIRD serves as the region's 10-year master plan.
 
 The roadmap is structured around the **BEIE Framework** (Bangsamoro Economic and Investment Ecosystem), organizing investment clusters into **Foundations, Transformers, Enablers, Connectors,** and **Financiers**, all anchored by **Moral Governance** as the central operating system.
 

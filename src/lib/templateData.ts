@@ -1405,7 +1405,7 @@ export const BUILTIN_TEMPLATES: PlanTemplate[] = [
         { category: 'opportunity', description: 'Islamic finance ecosystem development with 2028 target for Shariah-compliant financial system', impactScore: 5, likelihoodScore: 4 },
         { category: 'opportunity', description: 'BIMP-EAGA market access with 70M+ Muslim consumers in neighboring regions', impactScore: 5, likelihoodScore: 4 },
         { category: 'opportunity', description: 'Digital transformation enabling leapfrog development in e-government and fintech', impactScore: 4, likelihoodScore: 4 },
-        { category: 'opportunity', description: 'Government incentives through Board of Investments (BOI) and Economic Zone Authority (BEZA)', impactScore: 4, likelihoodScore: 4 },
+        { category: 'opportunity', description: 'Government incentives through the Bangsamoro Board of Investments (BBOI) and Economic Zone Authority (BEZA)', impactScore: 4, likelihoodScore: 4 },
         { category: 'threat', description: 'Competition from established halal hubs (Malaysia, Indonesia, UAE)', impactScore: 5, likelihoodScore: 5 },
         { category: 'threat', description: 'Standards recognition risks if OIC/SMIIC alignment not achieved', impactScore: 4, likelihoodScore: 5 },
         { category: 'threat', description: 'Investment perception risks due to security concerns and political transition uncertainty', impactScore: 4, likelihoodScore: 4 },

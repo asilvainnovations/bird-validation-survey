@@ -661,7 +661,7 @@ export const BIRD_SITES = {
   contact: {
     title: "Contact",
     url: "https://bird-contact.asilvainnovations.com",
-    description: "Contact page for the Bangsamoro Board of Investments - Ministry of Trade, Investment and Tourism.",
+    description: "Contact page for the Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT).",
   },
   actorsValueMap: {
     title: "Actors and Value Map",
