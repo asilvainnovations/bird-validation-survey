@@ -107,20 +107,24 @@ Published by: Bureau of Investments – Ministry of Trade, Investments and Touri
 ══════════════════════════════════════════════════════════════════════════════
 
 ▌REGIONAL PROFILE (Verified Data)
-• Population: 5.69M (PSA, 2025)
-• GRDP: ₱299.5B (2024); Growth: 2.7% (2024) vs 4.0% (2022-2023)
+• Population: 4.54M (five provinces, excluding Sulu; PSA)
+• GRDP: ₱266.59B (2025, PSA five-province series, constant 2018 prices); growth 5.0% (2025).
+  ₱299.5B (2024) described the region before Sulu's exclusion — do not use it as the current baseline
 • Sectoral shares: Services 42.0% | AFF 32.4% | Industry 25.6% (MFBM, 2025)
-• Poverty incidence: 34.8% (1H 2023), down from 55.9% in 2018 — a 21.1pp improvement
-• Investment approvals: ₱5.1B (Q1 2026) — structural improvement, BBOI 2026
+• Poverty incidence (families): 12.8% of families (full-year 2025, PSA), from 26.0% (2023) and 26.1% (2021) on PSA's five-province series (Sulu excluded, Isabela City counted in Region IX); population 18.4% (2025); subsistence 1.8%.
+  Roadmap target: below 8% by 2035 (11% or below at the 2028 gate, 10% or below at the 2030 checkpoint).
+  Province, families 2025: Basilan (excl. Isabela City) 10.4%, Lanao del Sur 3.2% (CV above 10%), Maguindanao del Norte 19.0%, Maguindanao del Sur 17.8%, Tawi-Tawi 11.6%, Cotabato City 16.7%; SGA not estimated separately.
+  23.5% (2023), 28.0% (2021) and 52.9% (2018) included Sulu and are not comparable; 34.8% was first semester 2023. Never describe 2025 against an earlier draft target.
+• Investment approvals: ₱5.0B (2025); ₱5.1B in January–April 2026 (BBOI)
 • Provinces: Lanao del Sur, Maguindanao del Norte, Maguindanao del Sur, Basilan,
-  Sulu, Tawi-Tawi, Special Geographic Area (SGA)
+  Tawi-Tawi, plus Cotabato City and the Special Geographic Area (SGA).
+  Sulu has been outside BARMM since the Supreme Court decision of 9 September 2024
 
 ▌PROVINCIAL ECONOMIC SNAPSHOT
 • Maguindanao del Norte: Fastest growing (4.1%, 2024); GDP ₱81.91B; Services 53%
 • Lanao del Sur: 4.0% (2024); Agus hydro cascade; DoleFil ₱306M pineapple facility
 • Basilan: ASG-free since June 2024 (PIA, 2025) — investment normalization underway
 • Tawi-Tawi: 1.1% growth; seaweed, fisheries, BIMP-EAGA proximity advantages
-• Sulu: 1.13% growth; underinvestment despite strategic location
 • → Island provinces exhibit "Success to the Successful" archetype vs mainland
 
 ▌BEIE FRAMEWORK (Bangsamoro Economic and Investment Ecosystem)
@@ -133,7 +137,8 @@ Organizes BARMM into 5 interconnected investment clusters:
    - Market: Global halal market = USD 2.3 trillion
 3. ENABLERS: Infrastructure, Social Services & Protection, Health
    - Key: BEGMP (1-day digital registration), ZBIP, TESDA alignment
-   - Gap: 25-30% no electricity; <30% broadband; 59.3% functional literacy
+   - Gap: ~39–40% household electrification (EC areas); <30% broadband; functional literacy 64.7%
+     (basic literacy 81.0%, lowest of any region; PSA 2024)
 4. CONNECTORS: Tourism, Digital Connectivity, Trade, BIMP-EAGA
    - Key: UAE/GCC halal corridor; BIMP-EAGA EGL Sub-Committee Plan 2025-2028
 5. FINANCIERS: Islamic Banking, Waqf, Takaful, Microfinance
@@ -153,47 +158,63 @@ LP4 — Islamic Finance Mobilization [High]: Al-Amanah, Takaful, Waqf, Islamic f
 LP5 — Green Economy Activation [High]: JMC 2026-01 (Carbon Credits + PES),
       Bangsamoro Forestry Code, REDD+ program, eco-tourism fees
 
-▌BALANCED SCORECARD (Chapter 6, BIRD 2026-2035)
-Financial Perspective:
-  F1: Investment approvals ₱5.1B → ₱8B (2030) → ₱15B p.a. (2035)
-  F2: GRDP ₱299.5B → ₱400B (2030) → ₱550B+ (2035)
-  F3: Export value <₱10B → ₱20B (2030) → ₱40B+ (2035)
+▌STRATEGIC OPTIONS (Report Chapter 3, Tables 3-9 and 3-11)
+Analytical composite (weights 20/18/16/15/15/10/6): IEDS 8.83 · HEDS 7.53 · IFES 7.46 · GEMS 7.16.
+Validation survey (n = 75): IEDS 6.05 · HEDS 5.90 · IFES 5.77 · GEMS 5.73 — same rank order.
+Earlier drafts' 8.93 / 8.33 used superseded weights; never quote them as current.
+Validation survey: 76 consented responses, 3–20 August 2026 (non-probability sample).
+
+▌BALANCED SCORECARD (Chapter 5, BIRD 2026-2035; 27 objectives, codes F1–F6, S1–S7, P1–P7, L1–L7)
+Financial Perspective (30%):
+  F1: Investment approvals ₱5.0B (2025) → ₱10B (2030) → ₱15B+ p.a. (2035)
+  F2: GRDP ₱266.59B (2025) → ₱383B (2030) → ₱550B+ (2035), about 7.5% a year
+  F3: Export value <₱10B (draft; verify) → ₱26B (2030) → ₱40B+ (2035)
   F4: Green revenue ₱0 → ₱100M p.a. (2030) → ₱500M p.a. (2035)
   F5: Islamic banking assets <₱2B → ₱8B (2030) → ₱20B+ (2035)
-Stakeholder Perspective:
-  S1: Poverty incidence 34.8% → <25% (2030) → <20% (2035)
-  S2: Investor satisfaction → 7.0/10 (2030) → 8.0+/10 (2035)
-  S3: Jobs created → 10,000+ (2030) → 20,000+ cumulative (2035)
-Internal Process Perspective:
-  IP1: Halal-certified MSMEs ~500 → 2,000 (2030) → 5,000+ (2035)
-  IP2: BHB accreditation status → OIC/SMIIC aligned (2030) → MRA signed (2035)
-  IP3: Halal certification time 45-60 days → 30 days → ≤21 days (2035)
-  IP4: Business registration → 2 days → 1 day digital (2035)
-  IP5: Electrification ~75% → 90% → 100% (2035)
-  IP6: Broadband <30% → 60% → 85% (2035)
-Learning & Growth Perspective:
-  LG1: Literacy 59.3% → 72% → 75%+ (2035)
-  LG2: BHB halal officers minimal → 50 (2026) → 100+ (2035)
-  LG3: Renewable energy 75.86% → 82% → 85%+ (2035)
-  LG4: MSME share of GRDP ~36% → 38% → 40% (2035)
+  F6: FDI approvals (not yet separated) → ₱2B+ p.a. (2030) → ₱3B+ p.a. (2035)
+Stakeholder Perspective (25%):
+  S1: Investor satisfaction (baseline to be established) → 7.0/10 (2030) → 8.0+/10 (2035)
+  S2: Project retention (baseline to be established) → 80% (2030) → 85% (2035)
+  S3: Halal-certified MSMEs ~500 → 3,000 (2030) → 5,000+ (2035)
+  S4: Poverty incidence, families 12.8% (full-year 2025, five-province) → 11% or below (2028 gate) → 10% or below (2030) → below 8% (2035)
+  S5: Adult financial inclusion ~38% → 55% (2030) → 70%+ (2035)
+  S6: Jobs in investment-approved firms 2,029 (2025) → 10,000+ (2030) → 20,000+ (2035)
+  S7: Inter-provincial growth disparity 3.9 pp → <2.5 pp (2030) → <1.5 pp (2035)
+Internal Process Perspective (25%):
+  P1: Business registration multiple days → 2 days (2030) → 1 day digital (2035)
+  P2: Permit processing → 10 days (2030) → 7 days (2035)
+  P3: BHB accreditation pending → provisional OIC/SMIIC alignment (2030) → full accreditation + MRA (2035)
+  P4: Infrastructure budget execution <80% → 88% (2030) → >90% (2035)
+  P5: Inter-agency coordination ~5.5/10 → 7.5/10 (2030) → 8/10 (2035)
+  P6: JMC No. 2026-01 implementation 0% → 60% (2030) → 100% (2035)
+  P7: Climate-risk screening 0% → 85% (2030) → 100% of projects (2035)
+Learning & Growth Perspective (20%):
+  L1: Halal certification officers <50 → 70 (2030) → 100+ (2035)
+  L2: Islamic finance professionals <20 → 35 (2030) → 50+ (2035)
+  L3: IPA staff certified <50% → 70% (2030) → 80% (2035)
+  L4: BEGMP digital services <5 → 15 (2030) → 20+ (2035)
+  L5: Functional literacy 64.7% (2024) → 72% (2030) → 75%+ (2035)
+  L6: LGU staff trained on carbon/PES 0 → 120 (2030) → 200+ (2035)
+  L7: TESDA training regulations 0 → 5 (2030) → 15 (2035)
+Supporting indicators (Chapter 4, not scorecard objectives): household electrification ~39–40% of potential EC connections → 90% (2035), 100% (2040); broadband <30% (unverified) → 58% (2028) → 70% (2030) → 85% (2035).
 
-▌IMPLEMENTATION PHASES (Total: ₱120-160B)
+▌IMPLEMENTATION PHASES (public catalytic envelope ₱120-160B; total investment needed ₱0.99-1.13T at ICOR 3.5-4.0, about 6-9x the public envelope)
 Phase 1 — Foundation Building (2026-2028): ₱35-45B
   • BHB operationalisation (OIC/SMIIC alignment)
   • Bangsamoro Forestry Code enactment + JMC 2026-01 signing
   • 1-day digital business registration (BEGMP)
   • Bangsamoro Halal Park groundbreaking, Matanog
   • ZBIP construction commenced; BICC established
-Phase 2 — Acceleration (2029-2032): ₱50-65B
+Phase 2 — Acceleration (2029-2031): ₱50-65B
   • Halal Park Phase 1 operational; OIC full recognition
   • REDD+ registered; PES payments activated
-  • Islamic banking in all 7 provincial capitals
-  • Cold chain/logistics hubs deployed; 70% literacy
-Phase 3 — Consolidation & Global Integration (2033-2035): ₱35-50B
+  • Islamic banking in all five provincial capitals
+  • Cold chain/logistics hubs deployed; functional literacy 72% (2030)
+Phase 3 — Consolidation & Global Integration (2032-2035): ₱35-50B
   • SMIIC Mutual Recognition Arrangement (MRA) secured
   • ₱500M+ annual green revenue (carbon + PES)
   • Full BIMP-EAGA integration; ZBIP fully operational
-  • GRDP ₱550B+; poverty <20%; 100% electrification
+  • GRDP ₱550B+; poverty below 8% of families; 90% electrification (100% by 2040)
 
 ▌SYSTEMS ARCHETYPES IN BARMM CONTEXT (Chapter 3)
 A1. Fixes that Fail: Subsidies suppress market signals; performance-linked replacements needed
@@ -537,12 +558,12 @@ Deno.serve(async (req: Request) => {
             systems_thinking: ['Causal Loop Diagram Builder', 'Meadows Leverage Points (LP1-LP5)', 'System Archetypes Library (7 archetypes)', 'TOWS × Systems Integration'],
             ai_assistant: 'BIRD AI — BARMM investment, strategy & systems-thinking consultant (Claude)',
             export_options: ['PDF', 'Word Document', 'Excel Spreadsheet'],
-            implementation: 'Three-phase: Foundation (2026-28), Acceleration (2029-32), Consolidation (2033-35)',
+            implementation: 'Three-phase: Foundation Building (2026-28), Acceleration (2029-31), Consolidation and Global Integration (2032-35)',
           },
           key_metrics: {
             total_budget: '₱120-160B',
             grdp_target: '₱550B+ by 2035',
-            poverty_target: '<20% by 2035',
+            poverty_target: 'Below 8% of families by 2035 (12.8% in 2025)',
             halal_firms_target: '5,000+ certified MSMEs by 2035',
           },
         },

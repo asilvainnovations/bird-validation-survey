@@ -572,7 +572,7 @@ export const BIRD_IMAGES = {
     category: "framework",
     section: "section12",
     alt: "Balanced Scorecard",
-    description: "Four-perspective pyramid: Learning & Growth → Internal Processes → Customer/Stakeholder → Financial Impact (550B GRDP, 20,000+ jobs, <20% poverty).",
+    description: "Four-perspective pyramid: Learning & Growth → Internal Processes → Customer/Stakeholder → Financial Impact (₱550B GRDP, 20,000+ jobs, poverty below 8% of families).",
   },
   economicOutcomesBSC: {
     title: "Economic Outcomes in Balanced Scorecard View",

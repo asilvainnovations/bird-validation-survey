@@ -37,10 +37,10 @@ Your expertise spans:
 - Survey sections: Orientation, Privacy, Demographics, BEIE, 5 Clusters, Operating Systems, IEDS, Metrics, BSC, Budget, Resources
 
 KEY DATA:
-- BARMM population: 5.69M (PSA 2025)
-- GRDP: ₱299.5B (2024); Growth: 2.7%
-- Poverty incidence: 34.8% (1H 2023)
-- Investment approvals: ₱5.1B (Q1 2026)
+- BARMM population: about 4.54M (2024, five provinces, excluding Sulu)
+- GRDP: ₱266.59B (2025, five provinces, constant 2018 prices); growth 5.0% (2025)
+- Poverty incidence: 12.8% of families (full-year 2025; 26.0% in 2023, same basis); roadmap target below 8% by 2035
+- Investment approvals: ₱5.0B (2025); ₱5.1B in January–April 2026
 - Halal-certified firms: ~500 (2024), target 5,000+ by 2035
 - 5 Leverage Points: LP1 (Halal Certification), LP2 (Infrastructure), LP3 (Governance), LP4 (Islamic Finance), LP5 (Green Economy)
 
